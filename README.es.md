@@ -8,7 +8,7 @@ Desarrollo backend / Bases de datos / DevOps
 
 El Salvador 🇸🇻
 
-[Portafolio](https://TU_PORTAFOLIO) · [LinkedIn](https://www.linkedin.com/in/TU_LINKEDIN) · [Correo](mailto:TU_CORREO)
+[Portafolio](https://randygutierrez.grupo-2g.com/) · [LinkedIn](https://www.linkedin.com/in/randygutierrezc) · [Correo](mailto:c.randy.gutierrez.c@gmail.com)
 
 [English](./README.md) · **Español**
 
